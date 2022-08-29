@@ -1,4 +1,4 @@
-<a href="https://github.com/jagodki/Malinki/wiki/Home">Home</a>
+[Home](https://github.com/jagodki/Malinki/wiki/Home)
 <ul>
   <li><a href="https://github.com/jagodki/Malinki/wiki/Xcode-project">Xcode Project</a>
     <ul>
