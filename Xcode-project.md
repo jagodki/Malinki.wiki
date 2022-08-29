@@ -1,0 +1,1 @@
+This chapter of the wiki contains information about setting up the Xcode project.
