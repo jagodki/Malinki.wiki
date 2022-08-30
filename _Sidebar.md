@@ -2,7 +2,7 @@
 <ul>
   <li><a href="https://github.com/jagodki/Malinki/wiki/Xcode-project">Xcode Project</a>
     <ul>
-      <li>Sub-page</li>
+      <li><a href="https://github.com/jagodki/Malinki/wiki/Project-Settings">Project settings</a></li>
       <li>Sub-page two</li>
     </ul>
   </li>
