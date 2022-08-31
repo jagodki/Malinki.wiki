@@ -2,8 +2,8 @@
 <ul>
   <li><a href="https://github.com/jagodki/Malinki/wiki/Xcode-project">Xcode Project</a>
     <ul>
-      <li><a href="https://github.com/jagodki/Malinki/wiki/Project-Settings">Project settings</a></li>
-      <li>Sub-page two</li>
+      <li><a href="https://github.com/jagodki/Malinki/wiki/Project-Settings">Project Settings</a></li>
+      <li><a href="https://github.com/jagodki/Malinki/wiki/Project-Assets">Project Assets</a></li>
     </ul>
   </li>
   <li><a href="https://github.com/jagodki/Malinki/wiki/Configuration-File">Configuration File</a>
