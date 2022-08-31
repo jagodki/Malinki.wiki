@@ -1,3 +1,9 @@
+```mermaid
+graph LR;
+    Assets-->AccentColor;
+    Assets-->BasemapImages;
+```
+
 ## Accent Colour
 Malinki requires an accent colour for customising the app. The Xcode project of this project contains a default colour (pink), which can be edited for your own app. Just select _**Assets**_ in the _**project navigator**_ on the left size. Then select the assets entry _**AccentColor**_ and open the _**Attributes Inspector**_ on the right side. There you have various options for adjusting the accent colour, e.g. change the colour and adjusting the _**Appearance**_ (only one colour or light and dark).
 <p align="center"><img src="https://raw.githubusercontent.com/jagodki/Malinki/main/assets/wiki_assets_colours.png" width=750/></p>
