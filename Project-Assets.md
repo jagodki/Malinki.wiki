@@ -1,7 +1,7 @@
 ```mermaid
 graph LR;
-    Assets-->AccentColor;
-    Assets-->BasemapImages;
+    id1(Assets)-->id2(AccentColor);
+    id1(Assets)-->id3(BasemapImages);
 ```
 
 ## Accent Colour
