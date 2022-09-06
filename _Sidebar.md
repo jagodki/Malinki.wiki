@@ -9,7 +9,7 @@
   </li>
   <li><a href="https://github.com/jagodki/Malinki/wiki/Configuration-File">Configuration File</a>
     <ul>
-      <li>Sub-page</li>
+      <li><a href="https://github.com/jagodki/Malinki/wiki/Root-Level">Root-Level</a></li>
       <li>Sub-page two</li>
     </ul>
   </li>
