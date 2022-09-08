@@ -17,6 +17,7 @@ The supportText object contains the following data:
     "sv": ""
 }
 ```
+## Data
 ### de
 The support text in German.
 ### en
