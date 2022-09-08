@@ -11,7 +11,8 @@ The mapConstraints objects contains the following data:
     "region": {}
 }
 ```
-## scale
+## Data
+### scale
 An object containing information about the minimum and maximum map scale for the app.
-## region
+### region
 An object containing information about the map region, respectively the bounding box of map.
