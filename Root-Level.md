@@ -19,6 +19,7 @@ The configuration file contains the following keys at the root level:
     "inAppPurchases": {}
 }
 ```
+## Data
 ### mapThemes
 An array to configure all data sticked together to themes.
 ### basemaps
