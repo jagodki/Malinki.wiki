@@ -17,13 +17,13 @@ The supportText object contains the following data:
     "sv": ""
 }
 ```
-## de
+### de
 The support text in German.
-## en
+### en
 The support text in English.
-## fr
+### fr
 The support text in French.
-## pl
+### pl
 The support text in Polish.
-## sv
+### sv
 The support text in Swedish.
