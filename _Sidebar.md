@@ -10,6 +10,7 @@
   <li><a href="https://github.com/jagodki/Malinki/wiki/Configuration-File">Configuration File</a>
     <ul>
       <li><a href="https://github.com/jagodki/Malinki/wiki/Root-Level">Root-Level</a></li>
+      <li><a href="https://github.com/jagodki/Malinki/wiki/mapConstraints">mapConstraints</a></li>
       <li><a href="https://github.com/jagodki/Malinki/wiki/inAppPurchases">inAppPurchases</a></li>
       <ul>
         <li><a href="https://github.com/jagodki/Malinki/wiki/supportText"> supportText</a></li>
