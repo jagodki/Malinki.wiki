@@ -11,6 +11,7 @@ The inAppPurchases object contains the following data:
     "supportText": {}
 }
 ```
+## Data
 ### mapToolsProductID
 The product id of the in-app purchase, used e.g. in AppStore Connect to register the product. Default-value is _**com.mapTools**_.
 ### supportText
