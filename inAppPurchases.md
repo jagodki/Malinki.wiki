@@ -6,7 +6,7 @@ graph TB;
 ## Overview
 The inAppPurchases object contains the following data:
 ```json
-{
+"inAppPurchases": {
     "mapToolsProductID": "",
     "supportText": {}
 }
