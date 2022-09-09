@@ -9,7 +9,10 @@
   </li>
   <li><a href="https://github.com/jagodki/Malinki/wiki/Configuration-File">Configuration File</a>
     <ul>
-      <li><a href="https://github.com/jagodki/Malinki/wiki/onStartUp"> onStartUp </a></li>
+      <li><a href="https://github.com/jagodki/Malinki/wiki/onStartUp">onStartUp</a></li>
+      <ul>
+        <li><a href="https://github.com/jagodki/Malinki/wiki/initialMapPosition">initialMapPosition</a></li>
+      </ul>
       <li><a href="https://github.com/jagodki/Malinki/wiki/mapConstraints">mapConstraints</a></li>
       <ul>
         <li><a href="https://github.com/jagodki/Malinki/wiki/scale">scale</a></li>
