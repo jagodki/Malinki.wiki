@@ -27,4 +27,5 @@
       </ul>
     </ul>
   </li>
+  <li><a href="https://github.com/jagodki/Malinki/wiki/Complete-Configuration">Complete Configuration</a></li>
 </ul>
