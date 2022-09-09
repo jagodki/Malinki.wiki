@@ -1,4 +1,5 @@
 The whole app will be set up with a JSON-based configuration file. The configuration controls not only the in-app purchases, map data and behaviour, but also (small) customisation. The following subpages of this chapter will be guide you through the configuration file. [An example file is included in the repository.](https://github.com/jagodki/Malinki/blob/main/iOS/src/Malinki/Malinki/Configuration.json)
+<p>The following wiki pages providing JSON examples for the different parts of the configuration. The footer offers a complete and empty configuration. Double and integer values, strings etc. in these examples are just placeholders and can be adjusted as needed. Mandatory configuration values are mentioned on the wiki pages.</p>
 
 ***
 
