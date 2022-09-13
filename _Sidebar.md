@@ -9,6 +9,9 @@
   </li>
   <li><a href="https://github.com/jagodki/Malinki/wiki/Configuration-File">Configuration File</a>
     <ul>
+      <li><a href="https://github.com/jagodki/Malinki/wiki/mapThemes">mapThemes</a></li>
+    </ul>
+    <ul>
       <li><a href="https://github.com/jagodki/Malinki/wiki/basemaps">basemaps</a></li>
       <ul>
         <li><a href="https://github.com/jagodki/Malinki/wiki/basemap">basemap</a></li>
