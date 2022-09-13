@@ -18,6 +18,7 @@
           <li><a href="https://github.com/jagodki/Malinki/wiki/rasterTypes">rasterTypes</a></li>
           <ul>
             <li><a href="https://github.com/jagodki/Malinki/wiki/tms">tms</a></li>
+            <li><a href="https://github.com/jagodki/Malinki/wiki/wms">wms</a></li>
           </ul>
         </ul>
       </ul>
