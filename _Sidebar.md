@@ -16,6 +16,9 @@
           <li><a href="https://github.com/jagodki/Malinki/wiki/externalNames">externalNames</a></li>
           <li><a href="https://github.com/jagodki/Malinki/wiki/zConstraints">zConstraints</a></li>
           <li><a href="https://github.com/jagodki/Malinki/wiki/rasterTypes">rasterTypes</a></li>
+          <ul>
+            <li><a href="https://github.com/jagodki/Malinki/wiki/tms">tms</a></li>
+          </ul>
         </ul>
       </ul>
       <li><a href="https://github.com/jagodki/Malinki/wiki/onStartUp">onStartUp</a></li>
