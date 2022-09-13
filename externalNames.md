@@ -19,12 +19,12 @@ The externalNames object contains the following data:
 ```
 ## Data
 ### de
-The external name of the basemap in German.
+The external name shown in the app to the user in German.
 ### en
-The external name of the basemap in English. This is the default language, if the device language is not supported by Malinki.
+The external name shown in the app to the user in English. This is the default language, if the device language is not supported by Malinki.
 ### fr
-The external name of the basemap in French.
+The external name shown in the app to the user in French.
 ### pl
-The external name of the basemap in Polish.
+The external name shown in the app to the user in Polish.
 ### sv
-The external name of the basemap in Swedish.
+The external name shown in the app to the user in Swedish.
