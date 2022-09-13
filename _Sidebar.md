@@ -12,6 +12,9 @@
       <li><a href="https://github.com/jagodki/Malinki/wiki/basemaps">basemaps</a></li>
       <ul>
         <li><a href="https://github.com/jagodki/Malinki/wiki/basemap">basemap</a></li>
+        <ul>
+          <li><a href="https://github.com/jagodki/Malinki/wiki/externalNames">externalNames</a></li>
+        </ul>
       </ul>
       <li><a href="https://github.com/jagodki/Malinki/wiki/onStartUp">onStartUp</a></li>
       <ul>
