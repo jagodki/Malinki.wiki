@@ -19,6 +19,7 @@
           <ul>
             <li><a href="https://github.com/jagodki/Malinki/wiki/tms">tms</a></li>
             <li><a href="https://github.com/jagodki/Malinki/wiki/wms">wms</a></li>
+            <li><a href="https://github.com/jagodki/Malinki/wiki/wmts">wmts</a></li>
           </ul>
         </ul>
       </ul>
