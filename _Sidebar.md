@@ -27,7 +27,7 @@
                     <li><a href="https://github.com/jagodki/Malinki/wiki/externalNames">externalNames</a></li>
                     <li><a href="https://github.com/jagodki/Malinki/wiki/vectorTypes">vectorTypes</a></li>
                      <ul>
-                       <li><a href="https://github.com/jagodki/Malinki/wiki/wfs">was</a></li>
+                       <li><a href="https://github.com/jagodki/Malinki/wiki/wfs">wfs</a></li>
                      </ul>
                   </ul>
               </ul>
