@@ -29,6 +29,7 @@
                      <ul>
                        <li><a href="https://github.com/jagodki/Malinki/wiki/wfs">wfs</a></li>
                      </ul>
+                    <li><a href="https://github.com/jagodki/Malinki/wiki/attributes">attributes</a></li>
                   </ul>
               </ul>
           </ul>
