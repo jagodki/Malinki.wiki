@@ -15,6 +15,9 @@
           <ul>
             <li><a href="https://github.com/jagodki/Malinki/wiki/externalNames">externalNames</a></li>
             <li><a href="https://github.com/jagodki/Malinki/wiki/layers">layers</a></li>
+              <ul>
+                <li><a href="https://github.com/jagodki/Malinki/wiki/rasterLayer">rasterLayer</a></li>
+              </ul>
           </ul>
       </ul>
     </ul>
