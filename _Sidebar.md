@@ -30,6 +30,11 @@
                        <li><a href="https://github.com/jagodki/Malinki/wiki/wfs">wfs</a></li>
                      </ul>
                     <li><a href="https://github.com/jagodki/Malinki/wiki/attributes">attributes</a></li>
+                    <li><a href="https://github.com/jagodki/Malinki/wiki/featureInfo">featureInfo</a></li>
+                     <ul>
+                       <li><a href="https://github.com/jagodki/Malinki/wiki/wms">wms</a></li>
+                       <li><a href="https://github.com/jagodki/Malinki/wiki/wfs">wfs</a></li>
+                     </ul>
                     <li><a href="https://github.com/jagodki/Malinki/wiki/style">style</a></li>
                      <ul>
                        <li><a href="https://github.com/jagodki/Malinki/wiki/annotationStyle">annotationStyle</a></li>
