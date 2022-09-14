@@ -12,6 +12,9 @@
       <li><a href="https://github.com/jagodki/Malinki/wiki/mapThemes">mapThemes</a></li>
       <ul>
         <li><a href="https://github.com/jagodki/Malinki/wiki/mapTheme">mapTheme</a></li>
+          <ul>
+            <li><a href="https://github.com/jagodki/Malinki/wiki/layers">layers</a></li>
+          </ul>
       </ul>
     </ul>
     <ul>
