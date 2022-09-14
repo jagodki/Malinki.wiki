@@ -30,6 +30,7 @@
                        <li><a href="https://github.com/jagodki/Malinki/wiki/wfs">wfs</a></li>
                      </ul>
                     <li><a href="https://github.com/jagodki/Malinki/wiki/attributes">attributes</a></li>
+                    <li><a href="https://github.com/jagodki/Malinki/wiki/style">style</a></li>
                   </ul>
               </ul>
           </ul>
