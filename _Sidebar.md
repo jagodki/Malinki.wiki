@@ -35,7 +35,8 @@
                        <li><a href="https://github.com/jagodki/Malinki/wiki/annotationStyle">annotationStyle</a></li>
                        <li><a href="https://github.com/jagodki/Malinki/wiki/featureStyle">featureStyle</a></li>
                        <ul>
-                         <li><a href="https://github.com/jagodki/Malinki/wiki/outline"> outline </a></li>
+                         <li><a href="https://github.com/jagodki/Malinki/wiki/outline">outline</a></li>
+                         <li><a href="https://github.com/jagodki/Malinki/wiki/fill">fill</a></li>
                        </ul>
                      </ul>
                   </ul>
