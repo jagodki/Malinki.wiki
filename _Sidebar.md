@@ -33,6 +33,7 @@
                     <li><a href="https://github.com/jagodki/Malinki/wiki/style">style</a></li>
                      <ul>
                        <li><a href="https://github.com/jagodki/Malinki/wiki/annotationStyle">annotationStyle</a></li>
+                       <li><a href="https://github.com/jagodki/Malinki/wiki/featureStyle">featureStyle</a></li>
                      </ul>
                   </ul>
               </ul>
