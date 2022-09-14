@@ -27,7 +27,7 @@ The wms object contains the following data:
 ### baseURL
 The base URL of the service. All other url parameters will be concated to this string.
 ### crs
-The CRS as EPSG code for GetMap-requests. `EPSG:3857` is recommended, `EPSG:4326` ist also possible but will result in distorted map images. Other CRS cannot be integrated.
+The CRS as EPSG code for GetMap-requests. `EPSG:3857` is recommended, `EPSG:4326` is also possible but will result in distorted map images. Other CRS cannot be integrated.
 ### layers
 The layers of the service to be queried.
 ### styles
