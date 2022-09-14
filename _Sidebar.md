@@ -23,6 +23,9 @@
                     <li><a href="https://github.com/jagodki/Malinki/wiki/rasterTypes">rasterTypes</a></li>
                  </ul>
                 <li><a href="https://github.com/jagodki/Malinki/wiki/vectorLayer">vectorLayer</a></li>
+                  <ul>
+                    <li><a href="https://github.com/jagodki/Malinki/wiki/externalNames">externalNames</a></li>
+                  </ul>
               </ul>
           </ul>
       </ul>
