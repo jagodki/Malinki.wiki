@@ -1,5 +1,6 @@
 [Home](https://github.com/jagodki/Malinki/wiki/Home)
 <ul>
+  <li><a href="https://github.com/jagodki/Malinki/wiki/Known-Issues">Known Issues</a>
   <li><a href="https://github.com/jagodki/Malinki/wiki/Xcode-project">Xcode Project</a>
     <ul>
       <li><a href="https://github.com/jagodki/Malinki/wiki/Project-Settings">Project Settings</a></li>
