@@ -7,3 +7,6 @@ To create a new app based on Malinki, just download the newest release from the 
 
 ## Structure
 The structure of the config file can be browsed on the right side with the table of content. Each configuration object has an own wiki article. Simple information like string or double values are written down in the articles.
+
+## Known Issues
+The known issues are documented in [this page](https://github.com/jagodki/Malinki/wiki/Known-Issues).
