@@ -22,6 +22,11 @@
                     <li><a href="https://github.com/jagodki/Malinki/wiki/externalNames">externalNames</a></li>
                     <li><a href="https://github.com/jagodki/Malinki/wiki/zConstraints">zConstraints</a></li>
                     <li><a href="https://github.com/jagodki/Malinki/wiki/rasterTypes">rasterTypes</a></li>
+                      <ul>
+                        <li><a href="https://github.com/jagodki/Malinki/wiki/tms">tms</a></li>
+                        <li><a href="https://github.com/jagodki/Malinki/wiki/wms">wms</a></li>
+                        <li><a href="https://github.com/jagodki/Malinki/wiki/wmts">wmts</a></li>
+                      </ul>
                     <li><a href="https://github.com/jagodki/Malinki/wiki/legendGraphic">legendGraphic</a></li>
                  </ul>
                 <li><a href="https://github.com/jagodki/Malinki/wiki/vectorLayer">vectorLayer</a></li>
