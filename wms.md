@@ -26,6 +26,13 @@ The wms object contains the following data:
 ## Data
 ### baseURL
 The base URL of the service. All other url parameters will be concated to this string.
+The string can contain the following time and date related placeholders and will be replaced with the current date and time (only UTC):
+- {YYYY}: the current year
+- {MM}: the current month
+- {DD}: the current day
+- {hh}: the current hour
+- {mm}: the current minute
+- {ss}: the current second
 ### crs
 The CRS as EPSG code for GetMap-requests. `EPSG:3857` is recommended, `EPSG:4326` is also possible but will result in distorted map images. Other CRS cannot be integrated.
 ### layers
