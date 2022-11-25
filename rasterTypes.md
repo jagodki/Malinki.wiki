@@ -23,4 +23,4 @@ An object containing the configuration for a WMS. This value has to be `null` if
 ### wmts
 An object containing the configuration for a WMTS. This value has to be `null` if not used.
 ### apple
-This value has to be `true`, if Apples own map service should be used and `null`, if not. The internal name of the layer has to be one of the predefined names to control the map type, if this value it `true`, documented in the basemap article.
+This value has to be `true`, if Apples own map service should be used and `null`, if not. The internal name of the layer has to be one of the predefined names to control the map type, if this value is `true`, documented in the [basemap article](https://github.com/jagodki/Malinki/wiki/basemap).
